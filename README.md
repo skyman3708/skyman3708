@@ -1,16 +1,21 @@
-## Hi there 👋
+## Upstream contributions
 
-<!--
-**skyman3708/skyman3708** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### GNU C Library (glibc)
 
-Here are some ideas to get you started:
+Commits authored by **JT Wang** in the [glibc](https://sourceware.org/glibc/) repository, reviewed and merged by the glibc maintainers. All of them ship in glibc 2.45.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Bug | Role | Commit | Summary |
+|---|---|---|---|
+| [BZ 34774](https://sourceware.org/bugzilla/show_bug.cgi?id=34774) ([CVE-2026-121758](https://www.cve.org/CVERecord?id=CVE-2026-121758)) | Fix (reported by Ksawery Radziwiłowicz, Trail of Bits) | [`170ee485`](https://sourceware.org/git/?p=glibc.git;a=commit;h=170ee485fa) | iconv: ISO-2022-CN-EXT: fix SO handling without a designation |
+| [BZ 34954](https://sourceware.org/bugzilla/show_bug.cgi?id=34954) | Reported and fixed | [`a785e472`](https://sourceware.org/git/?p=glibc.git;a=commit;h=a785e472) | elf: Bound note parsing in ldconfig PT_GNU_PROPERTY handling |
+| [BZ 35025](https://sourceware.org/bugzilla/show_bug.cgi?id=35025) | Reported and fixed | [`c4a858b4`](https://sourceware.org/git/?p=glibc.git;a=commit;h=c4a858b4c7c5948b73dd94e4df8e19e21656a89c) | iconv: ISO-2022-CN-EXT: fix SS2 error position |
+| [BZ 35025](https://sourceware.org/bugzilla/show_bug.cgi?id=35025) | Reported and fixed | [`3ffa5913`](https://sourceware.org/git/?p=glibc.git;a=commit;h=3ffa5913867aed17260f6604e73b00734ccf8db1) | iconv: ISO-2022-CN: fix SS2 handling with //IGNORE |
+| [BZ 35036](https://sourceware.org/bugzilla/show_bug.cgi?id=35036) | Reported and fixed | [`13813d6a`](https://sourceware.org/git/?p=glibc.git;a=commit;h=13813d6a39c5d976a35ff0984aff8e7f668661ce) | iconvdata: Use pending base character state in IBM1390, IBM1399 encoders |
+
+Under review:
+
+| Bug | Role | Patch | Summary |
+|---|---|---|---|
+| [BZ 35049](https://sourceware.org/bugzilla/show_bug.cgi?id=35049) | Reported and fixed | [libc-alpha](https://sourceware.org/pipermail/libc-alpha/2026-November/182362.html) | elf: Bound program header and dynamic section reads in ldconfig |
+
+Focus: robustness of glibc's stateful character-set converters (gconv / iconv) and ldconfig's ELF parsing.
